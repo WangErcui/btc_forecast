@@ -6,3 +6,5 @@ matplotlib>=3.6.0
 tensorflow>=2.12.0
 python-binance>=1.0.0
 jupyter
+backtrader
+torch
